@@ -10,7 +10,8 @@ export const profile = {
   location: 'India · Available for remote engagements',
   email: 'debsauryadeep@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sauryadeep-deb-b042a71a0',
-  resumePath: '/Sauryadeep-Deb-SAP-BTP-Integration-Resume.pdf',
+  // Plain <a> links don't get Next's basePath automatically, so it is added here.
+  resumePath: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/Sauryadeep-Deb-SAP-BTP-Integration-Resume.pdf`,
   summary:
     'Highly skilled SAP Integration Developer with around six years of professional experience designing and implementing robust integration solutions. I analyse business requirements and work closely with clients, cross-functional teams and stakeholders to deliver scalable, efficient solutions that consistently meet project objectives.',
 };
