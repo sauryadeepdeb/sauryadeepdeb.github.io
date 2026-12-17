@@ -86,7 +86,9 @@ p { margin: 0 0 1em; }
   width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px;
   display: grid; place-items: center; font-size: 2.4rem; font-weight: 700;
   background: linear-gradient(135deg, var(--primary), var(--navy)); color: #fff;
+  transition: transform 0.15s, box-shadow 0.15s;
 }
+.avatar:hover { text-decoration: none; transform: scale(1.04); box-shadow: 0 0 0 4px var(--primary-soft); }
 .hero-badges { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .hero-badges li { background: var(--bg-alt); border-radius: 8px; padding: 8px 12px; font-size: 0.9rem; font-weight: 500; }
 .hero-badges li:has(a) { padding: 0; }

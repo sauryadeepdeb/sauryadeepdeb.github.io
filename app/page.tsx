@@ -31,7 +31,7 @@ export default function Home() {
             <p className="muted small">{profile.location}</p>
           </div>
           <div className="hero-card">
-            <div className="avatar" aria-hidden="true">SD</div>
+            <Link href="/#contact" className="avatar" aria-label="Contact Sauryadeep Deb" title="Get in touch">SD</Link>
             <ul className="hero-badges">
               {certifications.filter((c) => c.short).map((c) => (
                 <li key={c.name}>
