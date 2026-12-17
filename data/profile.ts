@@ -18,7 +18,7 @@ export const profile = {
 
 export const stats = [
   { value: '6', suffix: 'yrs', label: 'SAP integration experience' },
-  { value: '70', suffix: '+', label: 'Interfaces delivered independently on one programme' },
+  { value: '100', suffix: '+', label: 'Interfaces delivered independently till now' },
   { value: '14', suffix: '', label: 'SAP Cloud Integration adapter types used in production' },
   { value: '5', suffix: '', label: 'Junior consultants mentored' },
 ];
