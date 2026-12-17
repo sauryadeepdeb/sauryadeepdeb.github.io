@@ -174,9 +174,9 @@ export default function Home() {
 
       <section id="contact" className="section contact">
         <div className="container contact-inner">
-          <h2>Let’s talk about your integration landscape</h2>
+          <h2>Let’s talk about your Integration landscape</h2>
           <p className="section-lead">
-            S/4HANA rollout, Neo → Cloud Foundry move, event-driven redesign or an interface backlog that needs clearing — I’m happy to help.
+            S/4HANA rollout, Neo → Cloud Foundry move, Event-Driven redesign or an interface backlog that needs clearing — I’m happy to help.
           </p>
           <div className="hero-actions">
             <a className="btn btn-primary" href={`mailto:${profile.email}`}>{profile.email}</a>
