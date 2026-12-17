@@ -30,13 +30,14 @@ export default function Home() {
             </div>
             <p className="muted small">{profile.location}</p>
           </div>
-          <div className="hero-card" aria-hidden="true">
-            <div className="avatar">SD</div>
+          <div className="hero-card">
+            <div className="avatar" aria-hidden="true">SD</div>
             <ul className="hero-badges">
-              <li>SAP Certified — Integration Suite</li>
-              <li>Claude Certified Associate</li>
-              <li>Claude Certified Developer</li>
-              <li>Microsoft AZ-900</li>
+              {certifications.filter((c) => c.short).map((c) => (
+                <li key={c.name}>
+                  <a href={c.url} target="_blank" rel="noreferrer" title="Verify on Credly (opens in a new tab)">{c.short}</a>
+                </li>
+              ))}
               <li>SAP Community author</li>
             </ul>
           </div>
@@ -149,11 +150,11 @@ export default function Home() {
           <h2>Certifications & publications</h2>
           <div className="cert-grid">
             {certifications.map((c) => (
-              <div key={c.name} className="card cert">
+              <a key={c.name} href={c.url} target="_blank" rel="noreferrer" className="card cert card-link">
                 <span className="cert-issuer">{c.issuer}</span>
                 <h3>{c.name}</h3>
-                {c.url && <a href={c.url} target="_blank" rel="noreferrer">Verify credential →</a>}
-              </div>
+                <span className="card-more">Verify credential →</span>
+              </a>
             ))}
             {publications.map((p) => (
               <a key={p.url} href={p.url} target="_blank" rel="noreferrer" className="card cert card-link">

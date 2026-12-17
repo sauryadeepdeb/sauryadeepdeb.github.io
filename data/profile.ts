@@ -110,30 +110,38 @@ export const systems = [
   'Custom REST / SOAP apps',
 ];
 
+// `short` is the label on the home page card; leave it empty to list the entry only in the Certifications section.
 export const certifications = [
   {
     name: 'SAP Certified — Integration with SAP Integration Suite',
+    short: 'SAP Certified — Integration Suite',
     issuer: 'SAP',
-    // TODO: add a Credly / SAP verification link
-    url: '',
+    url: 'https://www.credly.com/badges/7863f99e-5a94-406c-85f5-2199a0e25e3e/public_url',
   },
   {
     name: 'Claude Certified Associate – Foundations',
+    short: 'Claude Certified Associate',
     issuer: 'Anthropic',
-    // TODO: add a verification link
-    url: '',
+    url: 'https://www.credly.com/badges/ab42c063-cc9e-4c2e-8994-f93b0ed44c38/public_url',
   },
   {
     name: 'Claude Certified Developer – Foundations',
+    short: 'Claude Certified Developer',
     issuer: 'Anthropic',
-    // TODO: add a verification link
-    url: '',
+    url: 'https://www.credly.com/badges/b83a1dbd-2233-48d1-9836-a82df209e19c/public_url',
   },
   {
     name: 'Microsoft Certified: Azure Fundamentals (AZ-900)',
+    short: 'Microsoft AZ-900',
     issuer: 'Microsoft',
-    // TODO: add a Microsoft Learn verification link
-    url: '',
+    url: 'https://www.credly.com/badges/646fefd1-f34d-4159-bd2e-86caaa344682/public_url',
+  },
+  {
+    // Learning badge, not a certification; expired on Credly 2026-11-21.
+    name: 'Discovering Event-Driven Integration with SAP Integration Suite, Advanced Event Mesh',
+    short: '',
+    issuer: 'SAP · Record of Achievement · 2024',
+    url: 'https://www.credly.com/badges/9d7dc6af-4a9d-4012-bb7f-48dc6dd1649b/public_url',
   },
 ];
 
