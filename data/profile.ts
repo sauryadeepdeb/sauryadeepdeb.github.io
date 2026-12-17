@@ -113,8 +113,8 @@ export const systems = [
 // `short` is the label on the home page card; leave it empty to list the entry only in the Certifications section.
 export const certifications = [
   {
-    name: 'SAP Certified — Integration with SAP Integration Suite',
-    short: 'SAP Certified — Integration Suite',
+    name: 'SAP Certified - Integration Developer',
+    short: 'SAP Certified - Integration Developer',
     issuer: 'SAP',
     url: 'https://www.credly.com/badges/7863f99e-5a94-406c-85f5-2199a0e25e3e/public_url',
   },
