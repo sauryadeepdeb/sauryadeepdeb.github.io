@@ -34,6 +34,8 @@ export default function Home() {
             <div className="avatar">SD</div>
             <ul className="hero-badges">
               <li>SAP Certified — Integration Suite</li>
+              <li>Claude Certified Associate</li>
+              <li>Claude Certified Developer</li>
               <li>Microsoft AZ-900</li>
               <li>SAP Community author</li>
             </ul>

@@ -118,6 +118,18 @@ export const certifications = [
     url: '',
   },
   {
+    name: 'Claude Certified Associate – Foundations',
+    issuer: 'Anthropic',
+    // TODO: add a verification link
+    url: '',
+  },
+  {
+    name: 'Claude Certified Developer – Foundations',
+    issuer: 'Anthropic',
+    // TODO: add a verification link
+    url: '',
+  },
+  {
     name: 'Microsoft Certified: Azure Fundamentals (AZ-900)',
     issuer: 'Microsoft',
     // TODO: add a Microsoft Learn verification link
